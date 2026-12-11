@@ -71,4 +71,8 @@ programa
             para(inteiro j = 0; j < 4; j++)
             {
                 notas[i][j] = 0
-          
+            }
+        }
+    }
+
+    funcao cadastrarAluno()
