@@ -13,4 +13,12 @@ programa
 
         faca
         {
-       
+            escreva("\n========== BOLETIM ESCOLAR ==========\n")
+            escreva("1 - Cadastrar aluno\n")
+            escreva("2 - Registrar notas e faltas\n")
+            escreva("3 - Listar boletim geral\n")
+            escreva("4 - Consultar aluno\n")
+            escreva("5 - Relatorio de aprovacao\n")
+            escreva("0 - Sair\n")
+            escreva("Escolha uma opcao: ")
+            leia(opcao)
