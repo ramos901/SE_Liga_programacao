@@ -90,3 +90,14 @@ programa
             }
 
             quantidade++
+
+            escreva("\nAluno cadastrado com sucesso!\n")
+        }
+        senao
+        {
+            escreva("\nLimite de alunos atingido!\n")
+        }
+    }
+
+    funcao registrarNotas()
+    
