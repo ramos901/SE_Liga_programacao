@@ -50,4 +50,11 @@ programa
                     pare
 
                 caso contrario:
-           
+                    escreva("\nOpcao invalida!\n")
+            }
+
+        } enquanto(opcao != 0)
+    }
+
+    funcao carregarAlunos()
+    
