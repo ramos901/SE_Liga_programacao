@@ -64,4 +64,6 @@ programa
         nomes[3] = "Joao"
         nomes[4] = "Pedro"
 
-       
+        para(inteiro i = 0; i < 5; i++)
+        {
+            faltas[i] = 0
