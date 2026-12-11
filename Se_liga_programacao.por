@@ -47,4 +47,7 @@ programa
 
                 caso 0:
                     escreva("\nSistema encerrado!\n")
-                 
+                    pare
+
+                caso contrario:
+           
