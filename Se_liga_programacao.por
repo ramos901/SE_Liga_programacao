@@ -5,4 +5,12 @@ programa
     inteiro faltas[100]
     inteiro quantidade = 5
 
-   
+    funcao inicio()
+    {
+        inteiro opcao
+
+        carregarAlunos()
+
+        faca
+        {
+       
