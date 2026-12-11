@@ -22,3 +22,11 @@ programa
             escreva("0 - Sair\n")
             escreva("Escolha uma opcao: ")
             leia(opcao)
+
+            escolha(opcao)
+            {
+                caso 1:
+                    cadastrarAluno()
+                    pare
+
+              
