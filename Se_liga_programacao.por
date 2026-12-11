@@ -37,4 +37,8 @@ programa
                     listarBoletim()
                     pare
 
-               
+                caso 4:
+                    consultarAluno()
+                    pare
+
+              
