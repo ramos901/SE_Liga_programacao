@@ -101,3 +101,202 @@ programa
 
     funcao registrarNotas()
     
+{
+       inteiro codigo
+       real nota
+       inteiro totalFaltas
+
+
+       listarNomes()
+
+
+       escreva("\nDigite o numero do aluno: ")
+       leia(codigo)
+
+
+       se(codigo >= 1 e codigo <= quantidade)
+       {
+           para(inteiro j = 0; j < 4; j++)
+           {
+               faca
+               {
+                   escreva("Nota do ", j + 1, " bimestre (0 a 10): ")
+                   leia(nota)
+
+
+                   se(nota < 0 ou nota > 10)
+                   {
+                       escreva("Nota invalida!\n")
+                   }
+
+
+               } enquanto(nota < 0 ou nota > 10)
+
+
+               notas[codigo - 1][j] = nota
+           }
+
+
+           faca
+           {
+               escreva("Quantidade de faltas: ")
+               leia(totalFaltas)
+
+
+               se(totalFaltas < 0)
+               {
+                   escreva("Quantidade invalida!\n")
+               }
+
+
+           } enquanto(totalFaltas < 0)
+
+
+           faltas[codigo - 1] = totalFaltas
+
+
+           escreva("\nNotas e faltas registradas!\n")
+       }
+       senao
+       {
+           escreva("\nAluno nao encontrado!\n")
+       }
+   }
+
+
+   funcao listarNomes()
+   {
+       escreva("\n======= ALUNOS CADASTRADOS =======\n")
+
+
+       para(inteiro i = 0; i < quantidade; i++)
+       {
+           escreva(i + 1, " - ", nomes[i], "\n")
+       }
+   }
+
+
+   funcao real calcularMedia(inteiro indice)
+   {
+       real soma = 0
+
+
+       para(inteiro j = 0; j < 4; j++)
+       {
+           soma = soma + notas[indice][j]
+       }
+
+
+       retorne soma / 4
+   }
+
+
+   funcao cadeia obterSituacao(inteiro indice)
+   {
+       real media
+
+
+       media = calcularMedia(indice)
+
+
+       se(media >= 7)
+       {
+           retorne "Aprovado"
+       }
+       senao se(media >= 5)
+       {
+           retorne "Recuperacao"
+       }
+       senao
+       {
+           retorne "Reprovado"
+       }
+   }
+
+
+   funcao listarBoletim()
+   {
+       escreva("\n============ BOLETIM GERAL ============\n")
+
+
+       para(inteiro i = 0; i < quantidade; i++)
+       {
+           escreva("\nAluno: ", nomes[i], "\n")
+
+
+           para(inteiro j = 0; j < 4; j++)
+           {
+               escreva("Nota ", j + 1, ": ", notas[i][j], "\n")
+           }
+
+
+           escreva("Faltas: ", faltas[i], "\n")
+           escreva("Media: ", calcularMedia(i), "\n")
+           escreva("Situacao: ", obterSituacao(i), "\n")
+           escreva("---------------------------------------\n")
+       }
+   }
+
+
+   funcao consultarAluno()
+   {
+       inteiro codigo
+
+
+       listarNomes()
+
+
+       escreva("\nDigite o numero do aluno: ")
+       leia(codigo)
+
+
+       se(codigo >= 1 e codigo <= quantidade)
+       {
+           escreva("\n======= CONSULTA DO ALUNO =======\n")
+           escreva("Nome: ", nomes[codigo - 1], "\n")
+           escreva("Media: ", calcularMedia(codigo - 1), "\n")
+           escreva("Faltas: ", faltas[codigo - 1], "\n")
+           escreva("Situacao: ", obterSituacao(codigo - 1), "\n")
+       }
+       senao
+       {
+           escreva("\nCodigo de aluno invalido!\n")
+       }
+   }
+
+
+   funcao relatorio()
+   {
+       inteiro aprovados = 0
+       inteiro recuperacao = 0
+       inteiro reprovados = 0
+
+
+       para(inteiro i = 0; i < quantidade; i++)
+       {
+           se(calcularMedia(i) >= 7)
+           {
+               aprovados++
+           }
+           senao se(calcularMedia(i) >= 5)
+           {
+               recuperacao++
+           }
+           senao
+           {
+               reprovados++
+           }
+       }
+
+
+       escreva("\n========== RELATORIO ESCOLAR ==========\n")
+       escreva("Total de alunos: ", quantidade, "\n")
+       escreva("Aprovados: ", aprovados, "\n")
+       escreva("Em recuperacao: ", recuperacao, "\n")
+       escreva("Reprovados: ", reprovados, "\n")
+       escreva("=======================================\n")
+   }
+}
+
+
+
