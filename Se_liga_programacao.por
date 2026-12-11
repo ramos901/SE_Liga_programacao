@@ -57,4 +57,11 @@ programa
     }
 
     funcao carregarAlunos()
-    
+    {
+        nomes[0] = "Ana"
+        nomes[1] = "Carlos"
+        nomes[2] = "Mariana"
+        nomes[3] = "Joao"
+        nomes[4] = "Pedro"
+
+       
