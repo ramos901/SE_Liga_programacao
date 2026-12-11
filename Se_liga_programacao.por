@@ -29,4 +29,7 @@ programa
                     cadastrarAluno()
                     pare
 
-              
+                caso 2:
+                    registrarNotas()
+                    pare
+
