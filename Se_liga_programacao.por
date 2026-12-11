@@ -41,4 +41,8 @@ programa
                     consultarAluno()
                     pare
 
-              
+                caso 5:
+                    relatorio()
+                    pare
+
+                
