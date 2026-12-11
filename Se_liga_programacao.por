@@ -33,3 +33,8 @@ programa
                     registrarNotas()
                     pare
 
+                caso 3:
+                    listarBoletim()
+                    pare
+
+               
