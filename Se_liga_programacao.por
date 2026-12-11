@@ -45,4 +45,6 @@ programa
                     relatorio()
                     pare
 
-                
+                caso 0:
+                    escreva("\nSistema encerrado!\n")
+                 
