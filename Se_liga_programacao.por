@@ -76,3 +76,10 @@ programa
     }
 
     funcao cadastrarAluno()
+    {
+        se(quantidade < 100)
+        {
+            escreva("\nNome do aluno: ")
+            leia(nomes[quantidade])
+
+            faltas[quantidade] = 0
