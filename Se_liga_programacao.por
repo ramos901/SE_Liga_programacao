@@ -67,3 +67,8 @@ programa
         para(inteiro i = 0; i < 5; i++)
         {
             faltas[i] = 0
+
+            para(inteiro j = 0; j < 4; j++)
+            {
+                notas[i][j] = 0
+          
